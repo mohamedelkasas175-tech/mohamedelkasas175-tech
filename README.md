@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.gif" width="100%" alt="Mohamed Elkasas · Computer vision and applied machine learning · Co-founder of Masafa" />
+  <img src="profile-smart-city-v2.gif" width="100%" alt="Mohamed Elkasas · AI Engineer, AI Researcher and Entrepreneur · Ain Elmadina inspired smart city animation" />
 </p>
 
 <p align="center">
