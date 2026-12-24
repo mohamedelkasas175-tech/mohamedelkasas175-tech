@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I’m Mohamed Elkasas
 
-<!--
-**mohamedelkasas175-tech/mohamedelkasas175-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an AI Engineering student at Egyptian Russian University and the co-founder and COO of Masafa. I’m interested in using computer vision and applied machine learning to solve practical problems in mobility and urban services.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [Ain Elmadina · Visual Incident Classifier](https://github.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier) | A CNN and Streamlit prototype that classifies fire, smoke, traffic accidents, and normal scenes. It explores one feature of Ain Elmadina’s planned Detection Agent. |
+| [Disaster Relief Resource Allocation](https://github.com/mohamedelkasas175-tech/Disaster-Relief-Allocation) | A comparison of genetic algorithms, particle swarm optimization, and ant colony optimization under the same resource-allocation constraints. |
+| [EspoCRM Software Testing](https://github.com/mohamedelkasas175-tech/EspoCRM-Software-Testing) | I led a six-person team that completed 216 functional tests using Jira and Zephyr. I was responsible for the Accounts test cycle. |
+
+## Tools I work with
+
+Python · TensorFlow/Keras · OpenCV · scikit-learn · Streamlit · Git/GitHub
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-elkassas-8561172a6)
