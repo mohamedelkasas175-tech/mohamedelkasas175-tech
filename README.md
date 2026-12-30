@@ -3,7 +3,9 @@
 </p>
 
 <h1 align="center">Mohamed Elkasas</h1>
-<h3 align="center">AI Engineering Student · Applied Machine Learning · Computer Vision</h3>
+<p align="center"><img src="profile-photo.jpg" width="190" alt="Mohamed Alaa Elkasas" /></p>
+<h3 align="center">AI Engineer · AI Researcher · Entrepreneur</h3>
+<p align="center">Artificial Intelligence Engineering Student · Applied Machine Learning · Computer Vision · Leadership & Public Relations</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-elkassas-8561172a6"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -17,12 +19,15 @@
 
 I'm an **Artificial Intelligence Engineering student at the Egyptian Russian University** (expected graduation: 2027), interested in building practical AI systems that address real-world problems.
 
-My work focuses on **applied machine learning, computer vision, model evaluation, and turning prototypes into usable applications**. I also enjoy product thinking, entrepreneurship, and working with multidisciplinary teams.
+My work focuses on **applied machine learning, computer vision, NLP, speech recognition, and turning prototypes into usable applications**. Alongside engineering, I bring hands-on experience in entrepreneurship, public relations, partnerships, event organization, and leading multidisciplinary teams.
 
 - 🤖 Building and evaluating ML/CV solutions.
 - 🚦 Exploring AI for smart-city monitoring and urban mobility.
-- 🚀 Co-founder of **Masafa**, a smart public-transportation initiative.
-- 🏅 Huawei ICT Competition — Gold Medal, Computing Track (Egypt, 2024).
+- 🚀 **Founder & CEO — Masafa:** building smart transportation concepts for urban mobility challenges.
+- 🎓 **Executive Director — Computality Academy:** led technical and educational activities, workshops, teams, and student development.
+- 🤝 **Public Relations Manager — Huawei Academy:** managed PR operations, sponsorship outreach, external communications, events, and strategic partnerships.
+- 🛡️ **Head of Public Relations — Cyber Security Club:** led event communications, partnerships, media engagement, and sponsorship opportunities.
+- 🏅 **Huawei ICT Competition:** Gold Medalist, Computing Track (Egypt, 2024).
 
 ## Featured work
 
@@ -57,13 +62,30 @@ A computer-vision prototype exploring the visual-classification component of the
 - **Huawei Academy — ERU Chapter** — Progressed through public-relations and team-leadership roles.
 - **Computality Academy** — Held student-activity leadership responsibilities.
 
+## Certifications & training
+
+- Artificial Intelligence Ambassadors Program — NTI
+- Machine Learning Certification — Egyptian Russian University
+- Artificial Intelligence & Data Science — Science Land
+- AWS Certified Cloud Foundations — Amazon Web Services
+- Cloud Service Computing Micro-Certification — Huawei
+- Python Programming Basics & Database Fundamentals — MaharaTech
+- IoT Application Development — ITI; IoT Value Chain — MaharaTech
+- UX Design Fundamentals — MaharaTech
+- Professional Diploma in Public Relations & PR Management — Udemy
+- Media Relation Foundation — LinkedIn Learning
+- Potential Startup Program — ITIDA
+
 ## Technical toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,php,mysql,tensorflow,pytorch,opencv,sklearn,numpy,pandas,git,github,linux,docker,vscode" alt="Technology stack" />
 </p>
 
-**Core interests:** Machine Learning · Deep Learning · Computer Vision · NLP · Model Evaluation · AI Applications
+**Core interests:** Machine Learning · Deep Learning · Computer Vision · NLP · Speech Recognition · Speech Emotion Recognition · Model Evaluation · AI Applications
+
+**Leadership strengths:** Leadership · Team Management · Communication · Problem Solving · Critical Thinking · Business Development · Negotiation · Innovation  
+**Languages:** Arabic (Native) · English (Good Professional Proficiency)
 
 ## GitHub activity
 
