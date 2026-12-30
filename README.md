@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/main/profile-banner.jpg" width="100%" alt="Mohamed Elkasas — AI Engineer, AI Researcher and Entrepreneur" />
+  <img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/main/profile-smart-city-v2.gif" width="100%" alt="Mohamed Elkasas — AI engineering and smart-city visual" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/main/profile-photo.jpg" width="160" alt="Mohamed Alaa Elkasas" />
+  <img src="https://avatars.githubusercontent.com/u/250228836?v=4" width="160" alt="Mohamed Elkasas" />
 </p>
 <h1 align="center">Mohamed Elkasas</h1>
 <h3 align="center">AI Engineer · AI Researcher · Entrepreneur</h3>
