@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/250228836?v=4" width="160" alt="Mohamed Elkasas" />
+  <img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/main/profile-photo.jpg" width="160" alt="Mohamed Alaa Elkasas" />
 </p>
 <h1 align="center">Mohamed Elkasas</h1>
 <h3 align="center">AI Engineer · AI Researcher · Entrepreneur</h3>
