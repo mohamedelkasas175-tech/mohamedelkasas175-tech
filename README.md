@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="profile-smart-city-v2.gif" width="100%" alt="Mohamed Elkasas — AI engineering and smart-city visual" />
+  <img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/main/profile-smart-city-v2.gif" width="100%" alt="Mohamed Elkasas — AI engineering and smart-city visual" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/main/profile-photo.jpg" width="190" alt="Mohamed Alaa Elkasas" />
+</p>
 <h1 align="center">Mohamed Elkasas</h1>
-<p align="center"><img src="profile-photo.jpg" width="190" alt="Mohamed Alaa Elkasas" /></p>
 <h3 align="center">AI Engineer · AI Researcher · Entrepreneur</h3>
 <p align="center">Artificial Intelligence Engineering Student · Applied Machine Learning · Computer Vision · Leadership & Public Relations</p>
 
