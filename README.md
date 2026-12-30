@@ -1,66 +1,105 @@
 <p align="center">
-  <img src="profile-smart-city-v2.gif" width="100%" alt="Mohamed Elkasas · AI Engineer, AI Researcher and Entrepreneur · Ain Elmadina inspired smart city animation" />
+  <img src="profile-smart-city-v2.gif" width="100%" alt="Mohamed Elkasas — AI engineering and smart-city visual" />
 </p>
+
+<h1 align="center">Mohamed Elkasas</h1>
+<p align="center"><img src="profile-photo.jpg" width="190" alt="Mohamed Alaa Elkasas" /></p>
+<h3 align="center">AI Engineer · AI Researcher · Entrepreneur</h3>
+<p align="center">Artificial Intelligence Engineering Student · Applied Machine Learning · Computer Vision · Leadership & Public Relations</p>
 
 <p align="center">
-  <a href="#featured-project">Featured project</a> ·
-  <a href="#project-portfolio">Project portfolio</a> ·
-  <a href="#experience--recognition">Experience</a> ·
-  <a href="https://www.linkedin.com/in/mohamed-elkassas-8561172a6">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/mohamed-elkassas-8561172a6"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohamedelkasas175@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/mohamedelkasas175-tech"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-I’m an **AI Engineering student at Egyptian Russian University** and co-founder of **Masafa**. I work on computer vision and applied machine learning, with a particular interest in urban mobility and turning trained models into demos people can try.
+---
 
-## Featured project
+## About
 
-### Ain Elmadina · Visual Incident Classifier
+I'm an **Artificial Intelligence Engineering student at the Egyptian Russian University** (expected graduation: 2027), interested in building practical AI systems that address real-world problems.
 
-This course prototype explores **one feature of the planned Detection Agent** in Ain Elmadina. A five-block CNN classifies fire, smoke, road accidents, and normal scenes from images and sampled video frames. The project reported **91.31% accuracy on 11,142 test images**; video accuracy was not measured separately.
+My work focuses on **applied machine learning, computer vision, NLP, speech recognition, and turning prototypes into usable applications**. Alongside engineering, I bring hands-on experience in entrepreneurship, public relations, partnerships, event organization, and leading multidisciplinary teams.
 
-<a href="https://github.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier#image-classification-example">
-  <img width="740" src="https://raw.githubusercontent.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier/7459182f46d487d159ddaea954b4ed2e448afdb9/docs/ain-live-prediction.webp" alt="Streamlit dashboard showing a real wildfire image and the model’s Fire prediction" />
-</a>
+- 🤖 Building and evaluating ML/CV solutions.
+- 🚦 Exploring AI for smart-city monitoring and urban mobility.
+- 🚀 **Founder & CEO — Masafa:** building smart transportation concepts for urban mobility challenges.
+- 🎓 **Executive Director — Computality Academy:** led technical and educational activities, workshops, teams, and student development.
+- 🤝 **Public Relations Manager — Huawei Academy:** managed PR operations, sponsorship outreach, external communications, events, and strategic partnerships.
+- 🛡️ **Head of Public Relations — Cyber Security Club:** led event communications, partnerships, media engagement, and sponsorship opportunities.
+- 🏅 **Huawei ICT Competition:** Gold Medalist, Computing Track (Egypt, 2024).
 
-[Explore the project](https://github.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier) · [Open the shared Streamlit demo](https://ain-eye-of-the-city.streamlit.app/)
+## Featured work
 
-## Project portfolio
+### Ain Elmadina — Visual Incident Classifier
 
-### Applied machine learning & optimization
+A computer-vision prototype exploring the visual-classification component of the broader Ain Elmadina smart-city project. It classifies images into fire, smoke, road-accident, and normal-scene categories, with a Streamlit interface for experimentation.
 
-- **[Disaster Relief Resource Allocation](https://github.com/mohamedelkasas175-tech/Disaster-Relief-Allocation)** · Compared genetic algorithms, particle swarm optimization, and ant colony optimization on the same constrained allocation problem.
-- **[FlyRank · Content Refresh Prioritization](https://github.com/mohamedelkasas175-tech/FlyRank_ML_intern)** · Applied ML workspace for ranking pages for refresh review using anonymized data. See the [model comparison and validation results](https://github.com/mohamedelkasas175-tech/FlyRank_ML_intern/blob/main/outputs/model_report.md).
-- **AI CV Analyzer** · Extracts skills from CV text, identifies skill gaps, and suggests relevant job fields using NLP and scikit-learn.
+<p align="center">
+  <a href="https://github.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier">
+    <img width="86%" src="https://raw.githubusercontent.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier/7459182f46d487d159ddaea954b4ed2e448afdb9/docs/ain-live-prediction.webp" alt="Ain Elmadina visual incident classifier demo" />
+  </a>
+</p>
 
-### Computer vision & audio
+**Reported image-test accuracy: 91.31% across 11,142 test images.** This is an image-classification result; video performance was not evaluated separately.
 
-- **Fake vs. Real Images** · Compared a MobileNetV2 transfer-learning model, a small CNN, and a HOG + SVM baseline for classifying real and generated images.
-- **Smart Traffic Vision** · Explored real-time traffic monitoring and analysis with computer vision.
-- **Speech Recognition & Emotion Detection** · A project that transcribes speech and classifies emotion from audio signals.
+[Repository](https://github.com/mohamedelkasas175-tech/ain-elmadina-visual-incident-classifier) · [Live demo](https://ain-eye-of-the-city.streamlit.app/)
 
-### Web engineering & quality
+## Selected projects
 
-- **[BidSquare](https://github.com/Noga-66/Bidsquare-marketplace)** · Team web engineering project: a PHP/MySQL marketplace with auctions, fixed-price listings, and simulated checkout.
-- **[EspoCRM Software Testing](https://github.com/mohamedelkasas175-tech/EspoCRM-Software-Testing)** · Led a six-person team that completed 216 manual functional tests in Jira and Zephyr. I owned the Accounts module’s test cycle.
+| Project | What it demonstrates |
+|---|---|
+| [Disaster Relief Resource Allocation](https://github.com/mohamedelkasas175-tech/Disaster-Relief-Allocation) | Comparing GA, PSO, and ACO for a constrained resource-allocation problem. |
+| [FlyRank — ML Internship](https://github.com/mohamedelkasas175-tech/FlyRank_ML_intern) | ML-based prioritization and model evaluation using anonymized data. |
+| [Fake vs. Real Images](https://github.com/mohamedelkasas175-tech/Fake-and-Real-images) | Computer-vision experimentation with transfer learning and classical ML baselines. |
+| [BidSquare Marketplace](https://github.com/mohamedelkasas175-tech/Bidsquare-marketplace) | Team web-engineering project using PHP and MySQL. |
+| [EspoCRM Software Testing](https://github.com/mohamedelkasas175-tech/EspoCRM-Software-Testing) | QA documentation and a six-member manual-testing project using Jira and Zephyr. |
 
-<details>
-<summary>See the EspoCRM testing evidence</summary>
+## Experience & leadership
 
-<a href="https://github.com/mohamedelkasas175-tech/EspoCRM-Software-Testing#jira--zephyr--evidence-gallery">
-  <img width="660" src="https://raw.githubusercontent.com/mohamedelkasas175-tech/EspoCRM-Software-Testing/cd6d9b9744f4ec86c11ecfe0318aac2a1ab25731/evidence/04-test-player-pass.webp" alt="Zephyr Test Player showing completed Accounts tests" />
-</a>
+- **Kaffo for Software Development** — AI engineering and cross-functional work across marketing, sales, and operations.
+- **Masafa** — Co-founder, working on a smart public-transportation concept focused on reducing uncertainty and waiting time.
+- **Huawei Academy — ERU Chapter** — Progressed through public-relations and team-leadership roles.
+- **Computality Academy** — Held student-activity leadership responsibilities.
 
-</details>
+## Certifications & training
 
-## Experience & recognition
-
-- **Masafa** · Co-founded a smart public transportation initiative focused on reducing uncertainty and waiting time for microbus passengers in Egypt.
-- **Computality Academy & Huawei Academy** · Held leadership roles in student activities and public relations.
-- **Huawei ICT Competition** · Gold Medalist, Computing Track (Egypt, 2024).
+- Artificial Intelligence Ambassadors Program — NTI
+- Machine Learning Certification — Egyptian Russian University
+- Artificial Intelligence & Data Science — Science Land
+- AWS Certified Cloud Foundations — Amazon Web Services
+- Cloud Service Computing Micro-Certification — Huawei
+- Python Programming Basics & Database Fundamentals — MaharaTech
+- IoT Application Development — ITI; IoT Value Chain — MaharaTech
+- UX Design Fundamentals — MaharaTech
+- Professional Diploma in Public Relations & PR Management — Udemy
+- Media Relation Foundation — LinkedIn Learning
+- Potential Startup Program — ITIDA
 
 ## Technical toolkit
 
-**Languages:** `Python` `C++` `JavaScript` `SQL`  
-**Data & ML:** `TensorFlow` `Keras` `PyTorch` `scikit-learn` `OpenCV` `NumPy` `Pandas`  
-**Tools:** `Streamlit` `Git` `Linux` `Docker` `Jira` `Zephyr`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,php,mysql,tensorflow,pytorch,opencv,sklearn,numpy,pandas,git,github,linux,docker,vscode" alt="Technology stack" />
+</p>
 
-[Connect on LinkedIn](https://www.linkedin.com/in/mohamed-elkassas-8561172a6)
+**Core interests:** Machine Learning · Deep Learning · Computer Vision · NLP · Speech Recognition · Speech Emotion Recognition · Model Evaluation · AI Applications
+
+**Leadership strengths:** Leadership · Team Management · Communication · Problem Solving · Critical Thinking · Business Development · Negotiation · Innovation  
+**Languages:** Arabic (Native) · English (Good Professional Proficiency)
+
+## GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamedelkasas175-tech&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelkasas175-tech&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mohamedelkasas175-tech&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>Learning continuously. Building thoughtfully. Applying AI to problems that matter.</i>
+</p>
