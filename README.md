@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Mohamed Elkasas</h1>
-<p align="center"><img src="profile-photo.jpg" width="190" alt="Mohamed Alaa Elkasas" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mohamedelkasas175-tech/mohamedelkasas175-tech/profile/refresh-2026/profile-photo.jpg" width="190" alt="Mohamed Alaa Elkasas" /></p>
 <h3 align="center">AI Engineer · AI Researcher · Entrepreneur</h3>
 <p align="center">Artificial Intelligence Engineering Student · Applied Machine Learning · Computer Vision · Leadership & Public Relations</p>
 
